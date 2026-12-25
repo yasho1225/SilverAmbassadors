@@ -10,6 +10,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Cursor Cloud specific instructions
 
+- Read [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md) before visual or copy work
 - Product PRD: [`docs/PRD.md`](docs/PRD.md)
 - Install/run commands: see [`README.md`](README.md) (`npm install`, `npm run dev`, `npm run lint`, `npm run build`)
 - Club copy lives in `src/lib/content.ts`; form/calendar helpers in `src/lib/config.ts`
